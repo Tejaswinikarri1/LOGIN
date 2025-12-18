@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LOMAA IT SOLUTIONS PVT LTD</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #eef1f5;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        font-size: 28px;
+        text-align: center;
+        color: green;
+        font-weight: bold;
+    }
+
+    .login-box {
+        background: white;
+        padding: 30px;
+        width: 320px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        width: 95%;
+        padding: 10px;
+        border: none;
+        background: #06a313;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #0056b3;
+    }
+
+    #message {
+        margin-top: 10px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>LOMAA IT SOLUTIONS PVT LTD</h1>
+
+<div class="login-box">
+    <h2>Login</h2>
+
+    <input type="text" id="username" placeholder="Enter Username" />
+    <input type="password" id="password" placeholder="Enter Password" />
+
+    <button onclick="login()">Login</button>
+
+    <p id="message"></p>
+</div>
+
+<script>
+function login() {
+    const user = document.getElementById("username").value.trim();
+    const pass = document.getElementById("password").value.trim();
+
+    const correctUsername = "lomaa@gmail.com";
+    const correctPassword = "lomaa@123";
+
+    if (user === correctUsername && pass === correctPassword) {
+        document.getElementById("message").style.color = "green";
+        document.getElementById("message").innerText = "Login Successful!";
+    } else {
+        document.getElementById("message").style.color = "red";
+        document.getElementById("message").innerText = "Wrong Username or Password!";
+    }
+}
+</script>
+
+</body>
+</html>
